@@ -11,25 +11,18 @@ There is a [NuGet Package](https://www.nuget.org/packages/net7mma/) for this lib
 
 **Update **- Support for the following Digital Media Container Formats is now available:
 
-(mp4, mov, 3gp, f4v, etc) Base Media Files
-
-(avi, riff) Resource Interchange Files
-
-(ebml, mkv, mka, mks, mk3d, webm) Extensible Binary Meta-Language / Matroska / WebM Files
-
-(asf, wmv, wma) Advanced Systems /  Windows Media Format
-
-(.mxf, .omf, .aaf) Material eXchange Format
-
-(.gxf) General eXchange Format
-
-(.ogg, .ogv, .oga, .ogm) Ogg Container Format
-
-(.nut) Nut Media Container Format
-
-(.rm, .ra, .rv) Real Media Format
-
-(.ts, .ps, .m2ts, .evo, .vob, .pes, [etc]) Transport, Program and Packetized Elementary Streams
+|Format|Description|
+|-|-|
+|mp4, mov, 3gp, f4v, [etc]|Base Media Files|
+|avi, riff|Resource Interchange Files|
+|ebml, mkv, mka, mks, mk3d, webm|Extensible Binary Meta-Language / Matroska / WebM Files|
+|asf, wmv, wma|Advanced Systems /  Windows Media Format|
+|.mxf, .omf, .aaf|Material eXchange Format|
+|.gxf|General eXchange Format|
+|.ogg, .ogv, .oga, .ogm|Ogg Container Format|
+|.nut|Nut Media Container Format|
+|.rm, .ra, .rv|Real Media Format|
+|.ts, .ps, .m2ts, .evo, .vob, .pes, [etc]|Transport, Program and Packetized Elementary Streams|
 
 There also have been many recent improvements to the API!
 
