@@ -1,3 +1,5 @@
+[Original text from https://net7mma.codeplex.com]
+
 # Notes
 Currently the `RtspClient` implementation by default uses the SessionID assigned to it as a result of requests which are made to the remote end point. 
 
